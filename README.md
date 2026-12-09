@@ -25,5 +25,5 @@ Hey, I'm LordAI 👋
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=lordabuser&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lordabuser&layout=compact&hide_border=true&theme=github_dark&langs_count=8" />
 </p><p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lordpipon&theme=github-dark-blue&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lordabuser&theme=github-dark-blue&hide_border=true" />
 </p>
