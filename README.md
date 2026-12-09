@@ -22,8 +22,8 @@ Hey, I'm LordAI 👋
 📊 AliceAI Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lordpipon&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lordpipon&layout=compact&hide_border=true&theme=github_dark&langs_count=8" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lordabuser&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lordabuser&layout=compact&hide_border=true&theme=github_dark&langs_count=8" />
 </p><p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=lordpipon&theme=github-dark-blue&hide_border=true" />
 </p>
