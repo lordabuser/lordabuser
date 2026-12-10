@@ -15,10 +15,5 @@ Hey, I'm LordAI 👋
 </p>
 
 📊 AliceAI Stats
-
-<p align="center">
-  <img alt="Static Badge" src="https://img.shields.io/badge/github-stats-blue?logo=github">
-
-</p><p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lordabuser&theme=github-dark-blue&hide_border=true" />
-</p>
+<br/>
+  [![GitHub Stats](https://www.readmecodegen.com/api/github-stats/svg?username=lordabuser)](https://www.readmecodegen.com/custom-github-card-generator)
